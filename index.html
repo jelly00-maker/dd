@@ -1,0 +1,212 @@
+
+<h2 class="sr-only">S-06 출석 완료 페이지 와이어프레임</h2>
+<div style="padding: 1rem 0; display: flex; flex-direction: column; align-items: center; gap: 24px;">
+
+  <!-- 케이스 1: 일반 출석 완료 -->
+  <div style="width: 320px;">
+    <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 8px; font-weight: 500;">케이스 1 — 일반 출석 완료 (1~3일, 5~6일차)</p>
+    <div style="width: 320px; background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden;">
+
+      <!-- 앱바 -->
+      <div style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <div style="width: 20px;"></div>
+        <span style="font-size: 15px; font-weight: 500;">출석 완료</span>
+        <i class="ti ti-x" style="font-size: 18px; color: var(--color-text-secondary);" aria-hidden="true"></i>
+      </div>
+
+      <!-- 완료 안내 -->
+      <div style="padding: 28px 20px 20px; text-align: center;">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: #EEEDFE; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px;">
+          <i class="ti ti-check" style="font-size: 32px; color: #534AB7;" aria-hidden="true"></i>
+        </div>
+        <p style="font-size: 18px; font-weight: 500; margin: 0 0 4px;">출석 완료!</p>
+        <p style="font-size: 13px; color: var(--color-text-secondary); margin: 0 0 16px;">오늘도 출석했어요</p>
+        <div style="display: inline-flex; align-items: center; gap: 6px; background: #EEEDFE; border-radius: var(--border-radius-md); padding: 8px 16px;">
+          <i class="ti ti-flame" style="font-size: 16px; color: #D85A30;" aria-hidden="true"></i>
+          <span style="font-size: 14px; font-weight: 500; color: #3C3489;">36일 연속 출석 중</span>
+        </div>
+      </div>
+
+      <!-- 적립 포인트 -->
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 14px 16px; display: flex; align-items: center; justify-content: space-between;">
+          <span style="font-size: 14px; color: var(--color-text-secondary);">오늘 적립 포인트</span>
+          <span style="font-size: 18px; font-weight: 500; color: #534AB7;">+1 P</span>
+        </div>
+      </div>
+
+      <!-- 띠배너 광고 -->
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 32px; height: 32px; border-radius: var(--border-radius-md); background: var(--color-border-tertiary);"></div>
+            <span style="font-size: 12px; color: var(--color-text-secondary);">광고 · 앱 다운로드</span>
+          </div>
+          <span style="font-size: 11px; color: var(--color-text-secondary);">AD</span>
+        </div>
+      </div>
+
+      <!-- 보너스 복권 영역 -->
+      <div style="padding: 0 20px 24px;">
+        <div style="border: 1.5px solid #534AB7; border-radius: var(--border-radius-lg); padding: 14px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+            <i class="ti ti-ticket" style="font-size: 16px; color: #534AB7;" aria-hidden="true"></i>
+            <span style="font-size: 13px; font-weight: 500; color: #3C3489;">보너스 복권 1회</span>
+            <span style="font-size: 11px; background: #534AB7; color: #EEEDFE; border-radius: var(--border-radius-md); padding: 2px 6px;">지금 여기서만</span>
+          </div>
+          <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 12px;">페이지를 나가면 복권 기회가 사라져요!</p>
+          <button style="width: 100%; padding: 12px; background: #534AB7; color: #EEEDFE; border: none; border-radius: var(--border-radius-md); font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="ti ti-player-play" style="font-size: 14px;" aria-hidden="true"></i>
+            광고 보고 복권 참여하기
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 케이스 2: 4일 연속 출석 완료 -->
+  <div style="width: 320px;">
+    <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 8px; font-weight: 500;">케이스 2 — 4일 연속 출석 (일반 복권 보상)</p>
+    <div style="width: 320px; background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden;">
+
+      <div style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <div style="width: 20px;"></div>
+        <span style="font-size: 15px; font-weight: 500;">출석 완료</span>
+        <i class="ti ti-x" style="font-size: 18px; color: var(--color-text-secondary);" aria-hidden="true"></i>
+      </div>
+
+      <div style="padding: 28px 20px 20px; text-align: center;">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: #EEEDFE; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px;">
+          <i class="ti ti-check" style="font-size: 32px; color: #534AB7;" aria-hidden="true"></i>
+        </div>
+        <p style="font-size: 18px; font-weight: 500; margin: 0 0 4px;">4일 연속 출석!</p>
+        <p style="font-size: 13px; color: var(--color-text-secondary); margin: 0 0 16px;">일반 복권 추가 보상이 생겼어요</p>
+        <div style="display: inline-flex; align-items: center; gap: 6px; background: #EEEDFE; border-radius: var(--border-radius-md); padding: 8px 16px;">
+          <i class="ti ti-flame" style="font-size: 16px; color: #D85A30;" aria-hidden="true"></i>
+          <span style="font-size: 14px; font-weight: 500; color: #3C3489;">4일 연속 출석 중</span>
+        </div>
+      </div>
+
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 14px 16px; display: flex; align-items: center; justify-content: space-between;">
+          <span style="font-size: 14px; color: var(--color-text-secondary);">오늘 적립 포인트</span>
+          <span style="font-size: 18px; font-weight: 500; color: #534AB7;">+1 P</span>
+        </div>
+      </div>
+
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 32px; height: 32px; border-radius: var(--border-radius-md); background: var(--color-border-tertiary);"></div>
+            <span style="font-size: 12px; color: var(--color-text-secondary);">광고 · 앱 다운로드</span>
+          </div>
+          <span style="font-size: 11px; color: var(--color-text-secondary);">AD</span>
+        </div>
+      </div>
+
+      <!-- 4일차 보상: 일반 복권 (광고 없음) -->
+      <div style="padding: 0 20px 16px;">
+        <div style="border: 1.5px solid #1D9E75; border-radius: var(--border-radius-lg); padding: 14px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+            <i class="ti ti-ticket" style="font-size: 16px; color: #1D9E75;" aria-hidden="true"></i>
+            <span style="font-size: 13px; font-weight: 500; color: #085041;">4일 연속 보상 — 일반 복권</span>
+            <span style="font-size: 11px; background: #1D9E75; color: #E1F5EE; border-radius: var(--border-radius-md); padding: 2px 6px;">광고 없음</span>
+          </div>
+          <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 12px;">광고 없이 바로 복권에 참여할 수 있어요</p>
+          <button style="width: 100%; padding: 12px; background: #1D9E75; color: #E1F5EE; border: none; border-radius: var(--border-radius-md); font-size: 14px; font-weight: 500; cursor: pointer;">
+            일반 복권 참여하기
+          </button>
+        </div>
+      </div>
+
+      <!-- 보너스 복권 -->
+      <div style="padding: 0 20px 24px;">
+        <div style="border: 1.5px solid #534AB7; border-radius: var(--border-radius-lg); padding: 14px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+            <i class="ti ti-ticket" style="font-size: 16px; color: #534AB7;" aria-hidden="true"></i>
+            <span style="font-size: 13px; font-weight: 500; color: #3C3489;">보너스 복권 1회</span>
+            <span style="font-size: 11px; background: #534AB7; color: #EEEDFE; border-radius: var(--border-radius-md); padding: 2px 6px;">지금 여기서만</span>
+          </div>
+          <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 12px;">페이지를 나가면 복권 기회가 사라져요!</p>
+          <button style="width: 100%; padding: 12px; background: #534AB7; color: #EEEDFE; border: none; border-radius: var(--border-radius-md); font-size: 14px; font-weight: 500; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="ti ti-player-play" style="font-size: 14px;" aria-hidden="true"></i>
+            광고 보고 복권 참여하기
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 케이스 3: 7일 연속 출석 완료 -->
+  <div style="width: 320px;">
+    <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0 0 8px; font-weight: 500;">케이스 3 — 7일 연속 출석 (고급 복권 보상)</p>
+    <div style="width: 320px; background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-lg); overflow: hidden;">
+
+      <div style="padding: 12px 16px; display: flex; align-items: center; justify-content: space-between; border-bottom: 0.5px solid var(--color-border-tertiary);">
+        <div style="width: 20px;"></div>
+        <span style="font-size: 15px; font-weight: 500;">출석 완료</span>
+        <i class="ti ti-x" style="font-size: 18px; color: var(--color-text-secondary);" aria-hidden="true"></i>
+      </div>
+
+      <div style="padding: 28px 20px 20px; text-align: center;">
+        <div style="width: 64px; height: 64px; border-radius: 50%; background: #EEEDFE; display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; border: 2px solid #534AB7;">
+          <i class="ti ti-crown" style="font-size: 30px; color: #534AB7;" aria-hidden="true"></i>
+        </div>
+        <p style="font-size: 18px; font-weight: 500; margin: 0 0 4px;">7일 연속 달성!</p>
+        <p style="font-size: 13px; color: var(--color-text-secondary); margin: 0 0 16px;">고급 복권 추가 보상이 생겼어요 🎉</p>
+        <div style="display: inline-flex; align-items: center; gap: 6px; background: #EEEDFE; border-radius: var(--border-radius-md); padding: 8px 16px;">
+          <i class="ti ti-flame" style="font-size: 16px; color: #D85A30;" aria-hidden="true"></i>
+          <span style="font-size: 14px; font-weight: 500; color: #3C3489;">7일 연속 출석 완료</span>
+        </div>
+      </div>
+
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-lg); padding: 14px 16px; display: flex; align-items: center; justify-content: space-between;">
+          <span style="font-size: 14px; color: var(--color-text-secondary);">오늘 적립 포인트</span>
+          <span style="font-size: 18px; font-weight: 500; color: #534AB7;">+1 P</span>
+        </div>
+      </div>
+
+      <div style="padding: 0 20px 16px;">
+        <div style="background: var(--color-background-secondary); border-radius: var(--border-radius-md); padding: 10px 14px; display: flex; align-items: center; justify-content: space-between;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <div style="width: 32px; height: 32px; border-radius: var(--border-radius-md); background: var(--color-border-tertiary);"></div>
+            <span style="font-size: 12px; color: var(--color-text-secondary);">광고 · 앱 다운로드</span>
+          </div>
+          <span style="font-size: 11px; color: var(--color-text-secondary);">AD</span>
+        </div>
+      </div>
+
+      <!-- 7일차 보상: 고급 복권 (광고 없음) -->
+      <div style="padding: 0 20px 24px;">
+        <div style="border: 1.5px solid #534AB7; background: #EEEDFE; border-radius: var(--border-radius-lg); padding: 14px;">
+          <div style="display: flex; align-items: center; gap: 6px; margin-bottom: 6px;">
+            <i class="ti ti-ticket" style="font-size: 16px; color: #534AB7;" aria-hidden="true"></i>
+            <span style="font-size: 13px; font-weight: 500; color: #3C3489;">7일 연속 보상 — 고급 복권</span>
+            <span style="font-size: 11px; background: #534AB7; color: #EEEDFE; border-radius: var(--border-radius-md); padding: 2px 6px;">광고 없음</span>
+          </div>
+          <p style="font-size: 12px; color: #534AB7; margin: 0 0 12px;">기댓값 3.5P · 광고 없이 바로 참여 가능해요</p>
+          <button style="width: 100%; padding: 12px; background: #534AB7; color: #EEEDFE; border: none; border-radius: var(--border-radius-md); font-size: 14px; font-weight: 500; cursor: pointer;">
+            고급 복권 참여하기
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 스펙 노트 -->
+  <div style="padding: 10px 14px; background: var(--color-background-secondary); border-radius: var(--border-radius-md); width: 320px; box-sizing: border-box;">
+    <p style="font-size: 12px; color: var(--color-text-secondary); margin: 0;"><span style="font-weight: 500; color: var(--color-text-primary);">S-06</span> · 출석 완료 페이지</p>
+    <p style="font-size: 12px; color: var(--color-text-secondary); margin: 4px 0 0; line-height: 1.6;">
+      · 케이스 1: 일반 출석 — 보너스 복권 1회 (광고 필요)<br>
+      · 케이스 2: 4일 연속 — 일반 복권 (광고 없음) + 보너스 복권<br>
+      · 케이스 3: 7일 연속 — 고급 복권 (광고 없음)<br>
+      · 보너스 복권은 이 페이지 내에서만 참여 가능, 이탈 시 기회 소멸<br>
+      · 띠배너 광고: 모비위드, 비정상 광고 시 영역 미제공
+    </p>
+  </div>
+
+</div>
